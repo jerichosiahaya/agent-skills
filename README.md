@@ -21,6 +21,8 @@ Each skill must have a `SKILL.md` with valid frontmatter containing at least `na
 ## Available skills
 
 - [`vibetrap`](skills/vibetrap/SKILL.md) — a slow, conservative review workflow for understanding architecture and business logic before approving AI-assisted code changes.
+- [`swarm`](skills/swarm/SKILL.md) — splits one task across 2-5 parallel agents, then verifies and merges their work.
+- [`megaswarm`](skills/megaswarm/SKILL.md) — runs more than 5 independent tasks in waves, with a pilot, a check after each wave, and resumable state on disk.
 
 ## Using a skill with Pi
 
