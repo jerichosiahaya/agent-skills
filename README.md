@@ -1,10 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Agent Skills: silly names, serious work. Six skills: vibetrap, swarm, megaswarm, hallucinate-it, time-traveler and delete-it." width="100%">
+<img src="assets/banner.svg" alt="Agent Skills: reusable instructions for coding agents. A SKILL.md file goes to your agent, which does the work." width="100%">
 
 # Agent Skills
 
-![Skills: 6](https://img.shields.io/badge/skills-6-d2a8ff?style=flat-square)
 ![Dependencies: none](https://img.shields.io/badge/dependencies-none-7ee787?style=flat-square)
 ![Format: SKILL.md](https://img.shields.io/badge/format-SKILL.md-79c0ff?style=flat-square)
 
@@ -206,7 +205,7 @@ agent-skills/
 ## Status
 
 > [!NOTE]
-> This repository is being built incrementally, and the skills will change as they are used on real work. `swarm`, `megaswarm`, `hallucinate-it`, `time-traveler` and `delete-it` are new and have not been tested on real projects yet.
+> This repository is being built incrementally, and the skills will change as they are used on real work. Most of them are new and have not been tested on real projects yet.
 
 ## License
 
