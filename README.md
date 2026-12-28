@@ -120,7 +120,7 @@ The skills here contain instructions only: no scripts, no dependencies and no ba
 > 🌪️ **A swarm with a queue, for jobs too large to launch at once.**
 
 - **Use it for:** the same migration across many files, an audit of many modules, or research on many items.
-- **How it works:** it writes every task to `.swarm/tasks.md`, asks for your OK, tries 2 tasks first, then runs waves of at most 5 workers. Each wave must pass its checks before the next one starts.
+- **How it works:** it writes every task to `.swarm/tasks.md`, asks for your OK, tries 2 tasks first, then runs waves of at most 5 workers. Each wave must pass its checks before the next one starts. Tasks that need another task wait for it, and stuck ones are marked `blocked`.
 - **You get:** totals, failures with their causes, and a full report per task in `.swarm/results/`. An interrupted job can resume.
 - **Try:** `/megaswarm migrate every file in src/routes to the new router`
 
