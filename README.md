@@ -25,6 +25,11 @@ Some have silly names. All of them do real work: they favor clear instructions, 
 | 🍄 | [`hallucinate-it`](#hallucinate-it) | Invents the ideal solution, then fact-checks it | You want bold ideas that survive reality | Only if you ask for working code |
 | ⏳ | [`time-traveler`](#time-traveler) | Writes the incident report before the incident | You are about to ship a plan, design or feature | Only if you ask for fixes |
 | 🪓 | [`delete-it`](#delete-it) | Puts code on trial and removes what has no defense | A codebase has grown too large | Only what you approve |
+| 👵 | [`explain-to-grandma`](#explain-to-grandma) | Explains technical things in everyday words | Someone non-technical needs to get it, or you want to test your own understanding | No |
+| ☕ | [`blame-the-intern`](#blame-the-intern) | Blunt review that then tests its own complaints | You want harsh feedback without false alarms | Only if you ask for fixes |
+| 🦆 | [`rubber-duck-revenge`](#rubber-duck-revenge) | Asks questions until you find the bug | You want to solve it yourself | No |
+| 🧟 | [`cursed-first`](#cursed-first) | Writes the worst working solution, then the good one | You are stuck on where to start | Only if you ask for working code |
+| 🦹 | [`villain-mode`](#villain-mode) | Plays the worst users of your feature | You are building something people can abuse | Only if you ask for fixes |
 
 ## Quick start
 
@@ -163,6 +168,71 @@ The skills here contain instructions only: no scripts, no dependencies and no ba
 - **Try:** `/delete-it src/legacy`
 
 [Read the skill →](skills/delete-it/SKILL.md) · [Back to top ↑](#agent-skills)
+
+---
+
+### explain-to-grandma
+
+> 👵 **If you cannot say it simply, you may not understand it yet.**
+
+- **Use it for:** code, changes, errors and documents that a non-technical person needs to understand.
+- **How it works:** the agent reads the real source, explains it with one comparison from daily life, then checks where the comparison stops being true.
+- **You get:** a short story, why it matters, and an honest list of what the agent could not understand.
+- **Try:** `/explain-to-grandma what our payment webhook does`
+
+[Read the skill →](skills/explain-to-grandma/SKILL.md) · [Back to top ↑](#agent-skills)
+
+---
+
+### blame-the-intern
+
+> ☕ **Suspect everything, then apologize where you were wrong.**
+
+- **Use it for:** a blunt second look at code, including your own.
+- **How it works:** the agent accuses the code of everything it can, then looks for evidence that clears each accusation. The intern is imaginary, and real authors are never blamed.
+- **You get:** a verdict for each accusation: `GUILTY` with a failing case, `INNOCENT` or `UNPROVEN`.
+- **Try:** `/blame-the-intern review my uncommitted changes`
+
+[Read the skill →](skills/blame-the-intern/SKILL.md) · [Back to top ↑](#agent-skills)
+
+---
+
+### rubber-duck-revenge
+
+> 🦆 **The duck finally talks, but only in questions.**
+
+- **Use it for:** bugs and design problems that you want to work out yourself.
+- **How it works:** the agent asks one question at a time and follows the gaps in your answers. Ask for the answer at any time and it stops playing.
+- **You get:** a cause that you found and can explain, confirmed against the evidence.
+- **Try:** `/rubber-duck-revenge my cache returns old data`
+
+[Read the skill →](skills/rubber-duck-revenge/SKILL.md) · [Back to top ↑](#agent-skills)
+
+---
+
+### cursed-first
+
+> 🧟 **Start with the worst thing that works.**
+
+- **Use it for:** a blank page, or a design discussion that goes in circles.
+- **How it works:** the agent writes a terrible working version, names what makes it awful, turns each fault into a requirement, then writes the simplest version that meets them.
+- **You get:** the cursed version, its autopsy and the blessed version. The cursed one is never committed.
+- **Try:** `/cursed-first a rate limiter for our API`
+
+[Read the skill →](skills/cursed-first/SKILL.md) · [Back to top ↑](#agent-skills)
+
+---
+
+### villain-mode
+
+> 🦹 **Meet your worst users before launch.**
+
+- **Use it for:** sign-ups, payments, credits, uploads, sharing, and anything else worth cheating.
+- **How it works:** the agent plays lazy, greedy, nosy, destructive and insider users, then follows each scheme through your code to see if it works.
+- **You get:** schemes marked `WORKS`, `BLOCKED` or `UNKNOWN`, with the smallest defense for each one that works. Use it only on products you own or may test.
+- **Try:** `/villain-mode our referral credits`
+
+[Read the skill →](skills/villain-mode/SKILL.md) · [Back to top ↑](#agent-skills)
 
 ## Let your agent install a skill
 
